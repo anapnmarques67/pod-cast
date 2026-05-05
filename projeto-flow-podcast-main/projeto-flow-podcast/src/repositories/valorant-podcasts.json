@@ -1,0 +1,37 @@
+[
+  {
+    "podcastName": "valorant-esportes-br",
+    "episode": "Ep 1",
+    "videoId": "valbr001",
+    "title": "Panorama do cenário brasileiro e expectativas para o VCT",
+    "categories": ["esports", "valorant", "brasil"]
+  },
+  {
+    "podcastName": "valorant-esportes-br",
+    "episode": "Ep 2",
+    "videoId": "valbr002",
+    "title": "LOUD, MIBR e FURIA: quem lidera o VALORANT BR?",
+    "categories": ["esports", "times", "valorant"]
+  },
+  {
+    "podcastName": "valorant-esportes-br",
+    "episode": "Ep 3",
+    "videoId": "valbr003",
+    "title": "Meta atual: agentes, composições e mapas mais fortes",
+    "categories": ["esports", "meta", "gameplay"]
+  },
+  {
+    "podcastName": "valorant-esportes-br",
+    "episode": "Ep 4",
+    "videoId": "valbr004",
+    "title": "Entrevista com jogador do cenário tier 1 brasileiro",
+    "categories": ["esports", "entrevista", "proplayers"]
+  },
+  {
+    "podcastName": "valorant-esportes-br",
+    "episode": "Ep 5",
+    "videoId": "valbr005",
+    "title": "Polêmicas, transferências e bastidores do competitivo",
+    "categories": ["esports", "noticias", "valorant"]
+  }
+]
